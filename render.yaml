@@ -43,6 +43,5 @@ databases:
     postgresMajorVersion: "16"
     databaseName: aquaculture_db_fht0
     user: aquaculture_db_fht0_user
-    diskSizeGB: 1
     storageAutoscalingEnabled: false
     connectionPool: none
